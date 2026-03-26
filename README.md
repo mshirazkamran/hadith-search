@@ -1,5 +1,7 @@
 # Hadith Search using RAG (Sahih Bukhari)
 
+<small>*Note: this repo is only for public view, the original repo is private*</small>
+
 A Retrieval-Augmented Generation (RAG) based search system for exploring Sahih Bukhari with semantic search, validation, and concise summaries.
 
 Live: https://thehadith.netlify.app
@@ -11,10 +13,7 @@ This project enables users to search hadiths using embeddings and vector search,
 ## Tech Stack
 
 ### Backend  
-![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)  
-![Python](https://img.shields.io/badge/Python-3.x-blue)  
-![Qdrant](https://img.shields.io/badge/Qdrant-VectorDB-red)  
-![BGE](https://img.shields.io/badge/Embeddings-bge--small--en--v1.5-orange)  
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)  ![Python](https://img.shields.io/badge/Python-3.x-blue)  ![Qdrant](https://img.shields.io/badge/Qdrant-VectorDB-red)  ![BGE](https://img.shields.io/badge/Embeddings-bge--small--en--v1.5-orange)  
 
 - FastAPI (Python)  
 - BAAI/bge-small-en-v1.5 embeddings  
@@ -22,15 +21,13 @@ This project enables users to search hadiths using embeddings and vector search,
 - Gemini API with Groq API fallback for validation and summaries  
 
 ### Frontend  
-![React](https://img.shields.io/badge/React-Frontend-blue)  
-![Netlify](https://img.shields.io/badge/Netlify-Hosting-brightgreen)  
+![React](https://img.shields.io/badge/React-Frontend-blue)  ![Netlify](https://img.shields.io/badge/Netlify-Hosting-brightgreen)  
 
 - React  
 - Hosted on Netlify  
 
 ### Deployment  
-![Docker](https://img.shields.io/badge/Docker-Containerization-blue)  
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-black)  
+![Docker](https://img.shields.io/badge/Docker-Containerization-blue)  ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-black)  
 
 - Docker Compose  
 - GitHub Actions CI/CD pipeline  
