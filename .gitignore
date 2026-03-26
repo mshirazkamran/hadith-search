@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# envs
+.env
+.env.prod
+.env.dev
+
+# others
+.online-link
+add.txt
+.idea
+local-utils
+
+output/
+pdf/
+json/
+glowing-fishstick-backend.tar.gz
+.ruff_cache

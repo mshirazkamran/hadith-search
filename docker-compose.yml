@@ -1,0 +1,8 @@
+services:
+  api:
+    image: ghcr.io/mshirazkamran/backend_glowing_fishstick:latest
+    ports:
+      - "127.0.0.1:8010:8010" 
+    restart: always
+    env_file:
+      - .env

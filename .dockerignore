@@ -1,0 +1,28 @@
+# Git
+.git
+.gitignore
+
+# Python junk
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+.pytest_cache/
+.unittest_cache/
+.vscode/
+.idea/
+
+.env.dev
+.env.prod
+
+.ruff_cache/
+local-utils/
+output/
+pdf/
+.online-link
+add.txt
+.dockerignore
+Dockerfile
